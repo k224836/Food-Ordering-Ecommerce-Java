@@ -1,0 +1,21 @@
+# Compiled Java output
+*.class
+out/
+build/
+target/
+
+# Local account data and generated invoices (do not commit personal data)
+data/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Legacy runtime files from the original version
+details.txt
+Bill.txt
